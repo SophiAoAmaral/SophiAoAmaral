@@ -2,7 +2,7 @@
 
 **`Desenvolvedora Front-End e UI/UX`**
 
-Me chamo Sophia Oliveira do Amaral, tenho 19 anos e sou natural de São Paulo. Concluí o ensino médio em escola estadual com habilitação técnica em Administração e, atualmente, curso Análise e Desenvolvimento de Sistemas na PUCRS.
+Me chamo Sophia Oliveira do Amaral, tenho 20 anos e sou natural de São Paulo. Concluí o ensino médio em escola estadual com habilitação técnica em Administração e, atualmente, curso Análise e Desenvolvimento de Sistemas na PUCRS.
 Sou apaixonada por tecnologia e venho desenvolvendo aplicações web utilizando React, Tailwind CSS e Bootstrap, combinando boas práticas de desenvolvimento com interfaces modernas e responsivas. Estou constantemente evoluindo meus conhecimentos e colocando-os em prática por meio de projetos reais, com o objetivo de crescer cada vez mais na área de desenvolvimento de software.
 <p align="left">
     
