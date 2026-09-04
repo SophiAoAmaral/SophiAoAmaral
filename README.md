@@ -50,14 +50,12 @@ Sou apaixonada por tecnologia e venho desenvolvendo aplicações web utilizando 
 
 ### 📊 Estatísticas
 
+
 <p align="center">
-
-<img
-  align="left"
-  alt="GitHub Stats"
-  height="200"
-  style="padding-right: 10px;"
-  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=SophiAoAmaral&show_icons=true&theme=radical&locale=pt-br"
-/>
-
+  <img
+    height="180"
+    src="https://streak-stats.demolab.com?user=SophiAoAmaral&theme=radical"
+  />
 </p>
+
+
