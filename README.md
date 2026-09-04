@@ -50,19 +50,16 @@ Sou apaixonada por tecnologia e venho desenvolvendo aplicações web utilizando 
 
 ### 📊 Estatísticas
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=SophiAoAmaral&show_icons=true&theme=radical&locale=pt-br"
-  />
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophiAoAmaral&theme=radical&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+<p align="center">
+
+<img
+height="180"
+src="https://github-readme-stats.vercel.app/api?username=SophiAoAmaral&show_icons=true&theme=radical&locale=pt-br&cache_seconds=86400"
+/>
+
+<img
+height="180"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophiAoAmaral&layout=compact&theme=radical&langs_count=8"
+/>
 
 </p>
