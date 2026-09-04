@@ -53,13 +53,11 @@ Sou apaixonada por tecnologia e venho desenvolvendo aplicações web utilizando 
 <p align="center">
 
 <img
-  height="180"
-  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=SophiAoAmaral&show_icons=true&theme=radical"
-/>
-
-<img
-  height="180"
-  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=SophiAoAmaral&layout=compact&theme=radical"
+  align="left"
+  alt="GitHub Stats"
+  height="200"
+  style="padding-right: 10px;"
+  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=SophiAoAmaral&show_icons=true&theme=radical&locale=pt-br"
 />
 
 </p>
